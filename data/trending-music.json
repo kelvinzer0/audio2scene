@@ -1,23 +1,8 @@
 {
-  "fetched_at": "2026-12-04T12:52:46.256433+00:00",
+  "fetched_at": "2026-12-05T05:55:53.605102+00:00",
   "region": "ID",
-  "count": 11,
+  "count": 10,
   "tracks": [
-    {
-      "title": "Тримай",
-      "original_title": "оригинальный звук",
-      "artist": "Khrystyna Soloviy",
-      "creator": "Арина Фирсова",
-      "play_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c7/77/00/c7770094-fcd2-5786-faad-ce336e826738/mzaf_18054883758656410634.plus.aac.ep.m4a",
-      "tiktok_url": "https://www.tiktok.com/music/-7392292650533686021",
-      "download_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c7/77/00/c7770094-fcd2-5786-faad-ce336e826738/mzaf_18054883758656410634.plus.aac.ep.m4a",
-      "cover": "https://sys-datapoint.flaidata.com/Sound/Avatars/7392292650533686021.jpeg",
-      "duration": 8,
-      "likes": 53900,
-      "plays": 0,
-      "position": null,
-      "id": "cf6c5a46-12c1-4b1e-833c-3d37f2f5646f"
-    },
     {
       "title": "That’s So True",
       "original_title": "original sound",
