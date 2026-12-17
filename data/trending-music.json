@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-16T10:57:07.832464+00:00",
+  "fetched_at": "2026-12-17T04:35:55.014677+00:00",
   "region": "ID",
-  "count": 11,
+  "count": 10,
   "tracks": [
     {
       "title": "Тримай",
@@ -17,21 +17,6 @@
       "plays": 0,
       "position": null,
       "id": "cf6c5a46-12c1-4b1e-833c-3d37f2f5646f"
-    },
-    {
-      "title": "That’s So True",
-      "original_title": "original sound",
-      "artist": "Gracie Abrams",
-      "creator": "eaccfx",
-      "play_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/01/54/0701544d-0387-7923-4e28-252716dc4ceb/mzaf_6557816555375579726.plus.aac.ep.m4a",
-      "tiktok_url": "https://www.tiktok.com/music/-7427368954085002014",
-      "download_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/01/54/0701544d-0387-7923-4e28-252716dc4ceb/mzaf_6557816555375579726.plus.aac.ep.m4a",
-      "cover": "https://sys-datapoint.flaidata.com/Sound/Avatars/7427368954085002014.jpeg",
-      "duration": 34,
-      "likes": 309700,
-      "plays": 0,
-      "position": null,
-      "id": "bfc94407-e51e-406e-9b10-7ae3733cc3b9"
     },
     {
       "title": "Bahara (From \"I Hate Luv Storys\")",
